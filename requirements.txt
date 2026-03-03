@@ -48,7 +48,7 @@ Flask-PyMongo==2.3.0
 fonttools==4.47.0
 fqdn==1.5.1
 fsspec==2024.3.1
-gradio==4.24.0
+gradio==6.7.0
 gradio_client==0.14.0
 graze==0.1.11
 gTTS==2.5.0
