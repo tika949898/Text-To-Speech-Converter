@@ -42,7 +42,7 @@ executing==2.0.1
 fastapi==0.110.0
 fastjsonschema==2.19.1
 ffmpy==0.3.2
-filelock==3.13.3
+filelock==3.20.3
 Flask==3.0.0
 Flask-PyMongo==2.3.0
 fonttools==4.47.0
