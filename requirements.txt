@@ -162,7 +162,7 @@ QtPy==2.4.1
 referencing==0.32.1
 regex==2023.12.25
 remi==2022.7.27
-requests==2.31.0
+requests==2.33.0
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rich==13.7.1
