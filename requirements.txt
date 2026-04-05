@@ -127,7 +127,7 @@ protobuf==4.21.12
 psutil==5.9.7
 pure-eval==0.2.2
 py2store==0.1.19
-pyasn1==0.6.0
+pyasn1==0.6.3
 pyAudioAnalysis==0.3.14
 PyAutoGUI==0.9.54
 pycparser==2.21
